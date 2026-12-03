@@ -19,8 +19,8 @@ application:
             passwordSelector: "#user_password"
 services:
   haven:
-    # upstream: ghcr.io/havenweb/haven:latest@sha256:ea790978719ce24d85deb224633a46f09849c9123d94391c80e1871f4f08e107
-    image: registry.lazycat.cloud/czyt/havenweb/haven:efe408db3405388d
+    # upstream: ghcr.io/havenweb/haven:latest@sha256:e356009b0f870da69f3f431450aa6676c94ed2b21f4ea2f834674e4ed93e4ab2
+    image: registry.lazycat.cloud/czyt/havenweb/haven:17fa3d71e7d066d0
     environment:
       - RAILS_ENV=production
       - HAVEN_DB_HOST=haven-pg
